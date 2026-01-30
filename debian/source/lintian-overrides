@@ -1,0 +1,5 @@
+# Gooroom local package
+mousetweaks source: no-nmu-in-changelog
+mousetweaks source: source-nmu-has-incorrect-version-number
+mousetweaks source: latest-debian-changelog-entry-without-new-date
+mousetweaks source: unknown-field Original-Maintainer

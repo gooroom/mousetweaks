@@ -1,3 +1,13 @@
+mousetweaks (3.32.0-6+grm5~alpha1) gooroom-5.0-unstable; urgency=medium
+
+  [ Gooroom ]
+  * local package: Rebased on gooroom-5.0
+  * Add gooroom-0001-fixed-mouse-dwell-click-dialog.patch
+  * Add gooroom-0002-added-mouse-dwell-click-dialog-headerbar.patch
+  * Add gooroom-0003-updated-dwell-mouse-setting-type-insensitive.patch
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 30 Jan 2026 19:20:00 +0900
+
 mousetweaks (3.32.0-6) unstable; urgency=medium
 
   * Clean up Uploaders
