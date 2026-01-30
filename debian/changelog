@@ -1,20 +1,16 @@
-mousetweaks (3.32.0-4+grm4u1) unstable; urgency=medium
+mousetweaks (3.32.0-6) unstable; urgency=medium
 
-  [ Samuel Thibault ]
-  * [617c666c] Import Debian changes 3.32.0-3
+  * Clean up Uploaders
 
-  [ heejun.jang ]
-  * [60061ee1] [Bug:2035,2052]Fixed blank showing dialog when activing secondary clicked. Fixed dwell toggled event.
-  * [96a3b669] [Bug:3078]Added mouse dwell click dialog headerbar
-  * [2c31c958] [Bug:3404]Updated dwell mouse setting type insensitive
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 19 Apr 2025 08:30:31 -0400
 
-  [ Jenkins User ]
-  * [06ed39e0] Version 3.32.0-3+grm3u1 released
+mousetweaks (3.32.0-5) unstable; urgency=medium
 
-  [ jongkyung.woo ]
-  * [b9d11483] Rebased on gooroom-4.0
+  * Stop using debian/control.in and dh_gnome_clean
+  * Bump Standards Version to 4.7.0
+  * Run wrap-and-sort
 
- -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 11 Mar 2024 12:51:27 +0900
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Fri, 17 Jan 2025 19:03:18 -0500
 
 mousetweaks (3.32.0-4) unstable; urgency=medium
 
@@ -23,15 +19,6 @@ mousetweaks (3.32.0-4) unstable; urgency=medium
   * control: Make Multi-Arch: foreign.
 
  -- Samuel Thibault <sthibault@debian.org>  Sun, 01 Jan 2023 22:36:14 +0100
-
-mousetweaks (3.32.0-3+grm3u1) unstable; urgency=medium
-
-  [ heejun.jang ]
-  * [60061ee1] [Bug:2035,2052]Fixed blank showing dialog when activing secondary clicked. Fixed dwell toggled event.
-  * [96a3b669] [Bug:3078]Added mouse dwell click dialog headerbar
-  * [2c31c958] [Bug:3404]Updated dwell mouse setting type insensitive
-
- -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 04 Dec 2021 21:02:15 +0900
 
 mousetweaks (3.32.0-3) unstable; urgency=medium
 
