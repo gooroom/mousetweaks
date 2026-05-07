@@ -16,8 +16,8 @@ Build-Depends: debhelper-compat (= 13),
                libxtst-dev
 Rules-Requires-Root: no
 Standards-Version: 4.7.0
-Vcs-Browser: https://salsa.debian.org/gnome-team/mousetweaks
-Vcs-Git: https://salsa.debian.org/gnome-team/mousetweaks.git
+Vcs-Browser: https://github.com/gooroom/mousetweaks
+Vcs-Git: https://github.com/gooroom/mousetweaks.git
 Homepage: https://wiki.gnome.org/Projects/Mousetweaks
 
 Package: mousetweaks
